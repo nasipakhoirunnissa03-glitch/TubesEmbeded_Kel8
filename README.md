@@ -2,18 +2,18 @@
 
 **Proyek Besar Sistem Embedded**
 
-Judul : **(Isi Judul Proyek Kelompok 12)**
+Judul : **(Sistem Klasifikasi Warna Benda)**
 
 Nama Kelompok : Kelompok 12
 
 Anggota :
-- Anggota 1 (NIM)
-- Anggota 2 (NIM)
-- Anggota 3 (NIM)
+- Nasyifa Khoirunnisa (101022400188)
+- Natasya Putri (101022400244)
+- Thoriq Farrosh (101022400050)
 
 Link terkait :
 - Link Video/Youtube : (isi link video demo YouTube)
-- Link Wokwi : (opsional, isi jika ada simulasi)
+- Link Wokwi : (https://wokwi.com/projects/482398324254826497)
 
 Isi Folder :
 - `code/` : berisi kode-kode program utama dan library yang dibutuhkan
