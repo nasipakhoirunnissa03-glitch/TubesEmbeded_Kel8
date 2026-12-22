@@ -1,10 +1,10 @@
-# TubesEmbeded_Kel12
+# TubesEmbeded_Kel8
 
 **Proyek Besar Sistem Embedded**
 
 Judul : **(Sistem Klasifikasi Warna Benda)**
 
-Nama Kelompok : Kelompok 12
+Nama Kelompok : Kelompok 8
 
 Anggota :
 - Nasyifa Khoirunnisa (101022400188)
