@@ -99,7 +99,7 @@ struct ColorSample {
   float f[NUM_FEATURES]; // [r/(R+G+B), g/(R+G+B), b/(R+G+B), c_norm]
   int8_t label;
 };
-
+ 
 // Dataset bawaan awal (9 warna x 3 sampel).
 // Sangat disarankan kalibrasi langsung via Serial Monitor ("clear" lalu "cal 0".."cal 8")
 // agar sesuai dengan pencahayaan & benda fisik yang digunakan.

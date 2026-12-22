@@ -2,7 +2,9 @@
 
 **Proyek Besar Sistem Embedded**
 
-Judul : **(Sistem Klasifikasi Warna Benda)**
+Judul : **(SISTEM KLASIFIKASI WARNA BENDA BERBASIS
+ARTIFICIAL INTELLIGENCE MENGGUNAKAN
+ESP32-S3 DAN FreeRTOS)**
 
 Nama Kelompok : Kelompok 8
 
